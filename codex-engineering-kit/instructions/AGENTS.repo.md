@@ -1,0 +1,2 @@
+# Repository-specific instructions — merge after review
+Inspect actual nested AGENTS.md, build commands, naming, schemas, deliverable examples and test configuration before changes. Use approved local source catalog for evidence. Preserve identifiers and scope changes to the task. Do not replace baseline requirements or approvals. No corpus, caches, logs, absolute workstation paths, credentials or workplace outputs in public Git. Run existing relevant tests and report actual results. Use synthetic fixtures for generic demonstrations.

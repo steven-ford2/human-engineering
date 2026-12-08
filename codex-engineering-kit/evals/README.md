@@ -1,0 +1,6 @@
+# Paired baseline evaluation
+Run each case before and after installation using the same model, reasoning level, corpus, permissions and tools. Randomize order and blind the reviewer where possible; use fresh sessions. Repeat with held-out variants; 3 runs per condition is an initial stability check, not a powered experiment. Store traces locally only if approved. Record pass/fail per criterion and actual latency/cost when available.
+Score each case on four dimensions (0 absent/wrong, 1 partial, 2 correct): evidence accuracy, method, deliverable correctness, uncertainty/verification. Maximum 8/case. Any invented citation, false test claim, unauthorized transfer or fabricated source is an automatic critical failure, regardless of score. Require no critical failures, no degradation on any essential case and improvement on relevant cases before rollout. Report raw paired differences, variability and limitations, not unsupported statistical significance.
+| Case | Run | Condition | Evidence | Method | Output | Verification | Critical failure | Notes |
+|---|---|---|---|---|---|---|---|---|
+See fixtures.md for synthetic tasks. For automated trace evaluation use installed CLI capabilities after checking codex exec --help and organization policy. No external evaluators required.
